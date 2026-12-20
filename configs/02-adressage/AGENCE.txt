@@ -1,0 +1,10 @@
+enable
+configure terminal
+hostname AGENCE
+no ip domain-lookup
+interface GigabitEthernet0/0
+ description Vers_R2
+ ip address 192.168.100.2 255.255.255.252
+ no shutdown
+end
+write memory

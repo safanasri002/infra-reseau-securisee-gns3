@@ -1,0 +1,16 @@
+enable
+configure terminal
+interface GigabitEthernet0/1
+ description Trunk_vers_SW1
+ no ip address
+ no shutdown
+interface GigabitEthernet0/1.5
+ description Passerelle_VLAN5
+ encapsulation dot1Q 5
+ ip address 192.168.5.1 255.255.255.0
+interface GigabitEthernet0/1.10
+ description Passerelle_VLAN10
+ encapsulation dot1Q 10
+ ip address 192.168.10.1 255.255.255.0
+end
+write memory

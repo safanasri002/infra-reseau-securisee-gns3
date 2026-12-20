@@ -1,0 +1,7 @@
+enable
+configure terminal
+no ip route 192.168.5.0 255.255.255.0 10.0.0.6
+no ip route 192.168.10.0 255.255.255.0 10.0.0.6
+no ip route 192.168.100.0 255.255.255.252 10.0.0.6
+end
+write memory

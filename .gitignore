@@ -1,0 +1,14 @@
+*.ova
+*.iso
+*.img
+*.image
+*.bin
+*.qcow2
+*.vmdk
+*.vdi
+.env
+*.key
+*.pem
+configs/pfsense/*.xml
+configs/pfsense-*.xml
+__pycache__/

@@ -1,0 +1,16 @@
+enable
+configure terminal
+ip access-list extended ACL-LAN-DMZ
+ permit tcp 192.168.5.0 0.0.0.255 192.168.30.0 0.0.0.255 eq 80
+ permit tcp 192.168.5.0 0.0.0.255 192.168.30.0 0.0.0.255 eq 443
+ permit tcp 192.168.10.0 0.0.0.255 192.168.30.0 0.0.0.255 eq 80
+ permit tcp 192.168.10.0 0.0.0.255 192.168.30.0 0.0.0.255 eq 443
+ deny ip 192.168.5.0 0.0.0.255 192.168.30.0 0.0.0.255
+ deny ip 192.168.10.0 0.0.0.255 192.168.30.0 0.0.0.255
+ permit ip any any
+interface GigabitEthernet0/1.5
+ ip access-group ACL-LAN-DMZ in
+interface GigabitEthernet0/1.10
+ ip access-group ACL-LAN-DMZ in
+end
+write memory

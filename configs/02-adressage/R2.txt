@@ -1,0 +1,14 @@
+enable
+configure terminal
+hostname R2
+no ip domain-lookup
+interface FastEthernet0/0
+ description Vers_R1
+ ip address 10.0.0.6 255.255.255.252
+ no shutdown
+interface FastEthernet1/0
+ description Vers_Agence
+ ip address 192.168.100.1 255.255.255.252
+ no shutdown
+end
+write memory

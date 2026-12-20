@@ -1,0 +1,6 @@
+enable
+configure terminal
+interface GigabitEthernet0/1.5
+ ip helper-address 192.168.20.20
+end
+write memory

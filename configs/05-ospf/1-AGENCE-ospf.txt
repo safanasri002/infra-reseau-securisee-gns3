@@ -1,0 +1,11 @@
+enable
+configure terminal
+router ospf 1
+ router-id 3.3.3.3
+ network 192.168.100.0 0.0.0.3 area 0
+ network 192.168.5.0 0.0.0.255 area 0
+ network 192.168.10.0 0.0.0.255 area 0
+ passive-interface GigabitEthernet0/1.5
+ passive-interface GigabitEthernet0/1.10
+end
+write memory
