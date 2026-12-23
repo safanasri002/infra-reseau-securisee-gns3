@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="830" viewBox="0 0 1500 830" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1500" height="830" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="700" fill="#1f2937" text-anchor="start">Infrastructure réseau sécurisée : topologie</text>
+<text x="30" y="60" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">Société fictive : un siège et une agence reliés par trois routeurs OSPF</text>
+<rect x="20" y="80" width="640" height="730" rx="14" fill="#4b5563" fill-opacity="0.06" stroke="#4b5563" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="34" y="102" font-size="14" font-weight="700" fill="#4b5563" text-anchor="start">SIÈGE</text>
+<rect x="1100" y="330" width="380" height="480" rx="14" fill="#4b5563" fill-opacity="0.06" stroke="#4b5563" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1114" y="352" font-size="14" font-weight="700" fill="#4b5563" text-anchor="start">AGENCE</text>
+<rect x="40" y="120" width="400" height="150" rx="14" fill="#d97706" fill-opacity="0.06" stroke="#d97706" stroke-width="1.5"/>
+<text x="54" y="142" font-size="14" font-weight="700" fill="#d97706" text-anchor="start">ADMIN</text>
+<text x="54" y="160" font-size="12" font-weight="400" fill="#d97706" text-anchor="start">192.168.50.0/24</text>
+<rect x="40" y="295" width="400" height="290" rx="14" fill="#7c3aed" fill-opacity="0.06" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="54" y="317" font-size="14" font-weight="700" fill="#7c3aed" text-anchor="start">SERVERS</text>
+<text x="54" y="335" font-size="12" font-weight="400" fill="#7c3aed" text-anchor="start">192.168.20.0/24</text>
+<rect x="40" y="610" width="400" height="180" rx="14" fill="#dc2626" fill-opacity="0.06" stroke="#dc2626" stroke-width="1.5"/>
+<text x="54" y="632" font-size="14" font-weight="700" fill="#dc2626" text-anchor="start">DMZ</text>
+<text x="54" y="650" font-size="12" font-weight="400" fill="#dc2626" text-anchor="start">192.168.30.0/24</text>
+<rect x="690" y="330" width="560" height="205" rx="14" fill="#0891b2" fill-opacity="0.06" stroke="#0891b2" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="704" y="352" font-size="14" font-weight="700" fill="#0891b2" text-anchor="start">OSPF area 0</text>
+<line x1="560" y1="440" x2="380" y2="200" stroke="#d97706" stroke-width="2"/>
+<line x1="560" y1="440" x2="350" y2="440" stroke="#7c3aed" stroke-width="2"/>
+<line x1="560" y1="440" x2="350" y2="700" stroke="#dc2626" stroke-width="2"/>
+<text x="470" y="300" font-size="11" font-weight="400" fill="#d97706" text-anchor="middle">em1 · .50.1</text>
+<text x="455" y="430" font-size="11" font-weight="400" fill="#7c3aed" text-anchor="middle">em2 · .20.1</text>
+<text x="470" y="590" font-size="11" font-weight="400" fill="#dc2626" text-anchor="middle">em3 · .30.1</text>
+<line x1="592" y1="440" x2="763" y2="440" stroke="#4b5563" stroke-width="2.5"/>
+<text x="675" y="430" font-size="11" font-weight="400" fill="#1f2937" text-anchor="middle">10.0.0.0/30</text>
+<text x="612" y="462" font-size="10" font-weight="400" fill="#4b5563" text-anchor="start">em0 · .1</text>
+<text x="745" y="462" font-size="10" font-weight="400" fill="#4b5563" text-anchor="end">.2 · Fa1/1</text>
+<line x1="817" y1="440" x2="933" y2="440" stroke="#4b5563" stroke-width="2.5"/>
+<text x="875" y="430" font-size="11" font-weight="400" fill="#1f2937" text-anchor="middle">10.0.0.4/30</text>
+<text x="822" y="462" font-size="10" font-weight="400" fill="#4b5563" text-anchor="start">Fa1/0 · .5</text>
+<text x="928" y="462" font-size="10" font-weight="400" fill="#4b5563" text-anchor="end">.6 · Fa0/0</text>
+<line x1="987" y1="440" x2="1123" y2="440" stroke="#4b5563" stroke-width="2.5"/>
+<text x="1055" y="430" font-size="11" font-weight="400" fill="#1f2937" text-anchor="middle">192.168.100.0/30</text>
+<text x="992" y="462" font-size="10" font-weight="400" fill="#4b5563" text-anchor="start">Fa1/0 · .1</text>
+<text x="1118" y="462" font-size="10" font-weight="400" fill="#4b5563" text-anchor="end">.2 · Gi0/0</text>
+<line x1="790" y1="413" x2="790" y2="290" stroke="#4b5563" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="800" y="312" font-size="10" font-weight="400" fill="#4b5563" text-anchor="start">Fa0/0 (NAT)</text>
+<line x1="1170" y1="510" x2="1170" y2="615" stroke="#1f2937" stroke-width="4.5"/>
+<text x="1190" y="560" font-size="11" font-weight="400" fill="#1f2937" text-anchor="start">Gi0/1 · trunk 802.1Q</text>
+<text x="1190" y="575" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">VLAN 5 et 10</text>
+<line x1="1200" y1="630" x2="1350" y2="630" stroke="#1f2937" stroke-width="4.5"/>
+<text x="1275" y="620" font-size="11" font-weight="400" fill="#1f2937" text-anchor="middle">trunk</text>
+<line x1="1170" y1="645" x2="1150" y2="712" stroke="#059669" stroke-width="2"/>
+<line x1="1370" y1="645" x2="1270" y2="712" stroke="#059669" stroke-width="2"/>
+<line x1="1390" y1="645" x2="1420" y2="712" stroke="#2563eb" stroke-width="2"/>
+<line x1="152" y1="200" x2="320" y2="200" stroke="#d97706" stroke-width="2"/>
+<line x1="126" y1="360" x2="320" y2="435" stroke="#7c3aed" stroke-width="2"/>
+<line x1="126" y1="445" x2="320" y2="443" stroke="#7c3aed" stroke-width="2"/>
+<line x1="220" y1="500" x2="320" y2="450" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="146" y1="700" x2="320" y2="700" stroke="#dc2626" stroke-width="2"/>
+<rect x="528" y="410" width="64" height="60" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2"/>
+<line x1="560" y1="410" x2="560" y2="425" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="528" y1="425" x2="592" y2="425" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="544" y1="425" x2="544" y2="440" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="576" y1="425" x2="576" y2="440" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="528" y1="440" x2="592" y2="440" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="560" y1="440" x2="560" y2="455" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="528" y1="455" x2="592" y2="455" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="544" y1="455" x2="544" y2="470" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="576" y1="455" x2="576" y2="470" stroke="#dc2626" stroke-width="1.4"/>
+<text x="560" y="490" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">pfSense</text>
+<text x="560" y="505" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">pare-feu</text>
+<circle cx="790" cy="440" r="27" fill="#e0f2fe" stroke="#0891b2" stroke-width="2"/>
+<line x1="790" y1="434" x2="790" y2="424" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="790" y1="446" x2="790" y2="456" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="784" y1="440" x2="774" y2="440" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="796" y1="440" x2="806" y2="440" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<text x="790" y="486" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">R1</text>
+<text x="790" y="501" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">1.1.1.1</text>
+<circle cx="960" cy="440" r="27" fill="#e0f2fe" stroke="#0891b2" stroke-width="2"/>
+<line x1="960" y1="434" x2="960" y2="424" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="960" y1="446" x2="960" y2="456" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="954" y1="440" x2="944" y2="440" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="966" y1="440" x2="976" y2="440" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<text x="960" y="486" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">R2</text>
+<text x="960" y="501" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">2.2.2.2</text>
+<circle cx="1150" cy="440" r="27" fill="#e0f2fe" stroke="#0891b2" stroke-width="2"/>
+<line x1="1150" y1="434" x2="1150" y2="424" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1150" y1="446" x2="1150" y2="456" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1144" y1="440" x2="1134" y2="440" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1156" y1="440" x2="1166" y2="440" stroke="#0891b2" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1150" y="486" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">Routeur Agence</text>
+<text x="1150" y="501" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">3.3.3.3</text>
+<rect x="320" y="185" width="60" height="30" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+<rect x="329" y="196" width="7" height="8" rx="1" fill="#d97706"/>
+<rect x="341" y="196" width="7" height="8" rx="1" fill="#d97706"/>
+<rect x="353" y="196" width="7" height="8" rx="1" fill="#d97706"/>
+<rect x="365" y="196" width="7" height="8" rx="1" fill="#d97706"/>
+<text x="350" y="232" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">Switch4</text>
+<rect x="320" y="425" width="60" height="30" rx="6" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="329" y="436" width="7" height="8" rx="1" fill="#7c3aed"/>
+<rect x="341" y="436" width="7" height="8" rx="1" fill="#7c3aed"/>
+<rect x="353" y="436" width="7" height="8" rx="1" fill="#7c3aed"/>
+<rect x="365" y="436" width="7" height="8" rx="1" fill="#7c3aed"/>
+<text x="350" y="472" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">Switch3</text>
+<rect x="320" y="685" width="60" height="30" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<rect x="329" y="696" width="7" height="8" rx="1" fill="#dc2626"/>
+<rect x="341" y="696" width="7" height="8" rx="1" fill="#dc2626"/>
+<rect x="353" y="696" width="7" height="8" rx="1" fill="#dc2626"/>
+<rect x="365" y="696" width="7" height="8" rx="1" fill="#dc2626"/>
+<text x="350" y="732" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">Switch5</text>
+<rect x="1140" y="615" width="60" height="30" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<rect x="1149" y="626" width="7" height="8" rx="1" fill="#1f2937"/>
+<rect x="1161" y="626" width="7" height="8" rx="1" fill="#1f2937"/>
+<rect x="1173" y="626" width="7" height="8" rx="1" fill="#1f2937"/>
+<rect x="1185" y="626" width="7" height="8" rx="1" fill="#1f2937"/>
+<text x="1170" y="662" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">SW1</text>
+<rect x="1350" y="615" width="60" height="30" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<rect x="1359" y="626" width="7" height="8" rx="1" fill="#1f2937"/>
+<rect x="1371" y="626" width="7" height="8" rx="1" fill="#1f2937"/>
+<rect x="1383" y="626" width="7" height="8" rx="1" fill="#1f2937"/>
+<rect x="1395" y="626" width="7" height="8" rx="1" fill="#1f2937"/>
+<text x="1380" y="662" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">SW2</text>
+<path d="M756 244 a16 16 0 0 1 4 -31 a22 22 0 0 1 40 -6 a17 17 0 0 1 26 17 a14 14 0 0 1 -4 20 z" fill="#f3f4f6" stroke="#4b5563" stroke-width="2"/>
+<text x="790" y="268" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">Cloud1</text>
+<text x="790" y="282" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">accès externe</text>
+<rect x="108" y="182" width="44" height="28" rx="3" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+<line x1="120" y1="216" x2="140" y2="216" stroke="#d97706" stroke-width="2.5"/>
+<line x1="130" y1="210" x2="130" y2="216" stroke="#d97706" stroke-width="2"/>
+<text x="130" y="240" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">PC-Admin</text>
+<text x="130" y="254" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">192.168.50.10</text>
+<rect x="94" y="338" width="32" height="44" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<line x1="101" y1="348" x2="119" y2="348" stroke="#7c3aed" stroke-width="2"/>
+<line x1="101" y1="359" x2="119" y2="359" stroke="#7c3aed" stroke-width="2"/>
+<line x1="101" y1="370" x2="119" y2="370" stroke="#7c3aed" stroke-width="2"/>
+<text x="110" y="400" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">Windows Server</text>
+<text x="110" y="414" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">.20.20 · DHCP, DNS</text>
+<rect x="94" y="423" width="32" height="44" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<line x1="101" y1="433" x2="119" y2="433" stroke="#7c3aed" stroke-width="2"/>
+<line x1="101" y1="444" x2="119" y2="444" stroke="#7c3aed" stroke-width="2"/>
+<line x1="101" y1="455" x2="119" y2="455" stroke="#7c3aed" stroke-width="2"/>
+<text x="110" y="485" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">Ubuntu Server</text>
+<text x="110" y="499" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">.20.50</text>
+<path d="M156 522 a16 16 0 0 1 4 -31 a22 22 0 0 1 40 -6 a17 17 0 0 1 26 17 a14 14 0 0 1 -4 20 z" fill="#f3f4f6" stroke="#4b5563" stroke-width="2"/>
+<text x="190" y="546" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">Cloud2</text>
+<text x="190" y="560" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">VMnet2</text>
+<rect x="284" y="488" width="32" height="44" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<line x1="291" y1="498" x2="309" y2="498" stroke="#7c3aed" stroke-width="2"/>
+<line x1="291" y1="509" x2="309" y2="509" stroke="#7c3aed" stroke-width="2"/>
+<line x1="291" y1="520" x2="309" y2="520" stroke="#7c3aed" stroke-width="2"/>
+<text x="300" y="550" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">Zabbix</text>
+<text x="300" y="564" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">.20.30 · VM hors GNS3</text>
+<line x1="224" y1="513" x2="284" y2="510" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="114" y="678" width="32" height="44" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<line x1="121" y1="688" x2="139" y2="688" stroke="#dc2626" stroke-width="2"/>
+<line x1="121" y1="699" x2="139" y2="699" stroke="#dc2626" stroke-width="2"/>
+<line x1="121" y1="710" x2="139" y2="710" stroke="#dc2626" stroke-width="2"/>
+<text x="130" y="740" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">Web Server</text>
+<text x="130" y="754" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">.30.10 · HTTP/HTTPS</text>
+<rect x="1128" y="712" width="44" height="28" rx="3" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+<line x1="1140" y1="746" x2="1160" y2="746" stroke="#059669" stroke-width="2.5"/>
+<line x1="1150" y1="740" x2="1150" y2="746" stroke="#059669" stroke-width="2"/>
+<text x="1150" y="770" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">PC1</text>
+<text x="1150" y="784" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">DHCP</text>
+<rect x="1248" y="712" width="44" height="28" rx="3" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+<line x1="1260" y1="746" x2="1280" y2="746" stroke="#059669" stroke-width="2.5"/>
+<line x1="1270" y1="740" x2="1270" y2="746" stroke="#059669" stroke-width="2"/>
+<text x="1270" y="770" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">PC2</text>
+<text x="1270" y="784" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">DHCP</text>
+<rect x="1398" y="712" width="44" height="28" rx="3" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<line x1="1410" y1="746" x2="1430" y2="746" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="1420" y1="740" x2="1420" y2="746" stroke="#2563eb" stroke-width="2"/>
+<text x="1420" y="770" font-size="12" font-weight="700" fill="#1f2937" text-anchor="middle">PC3</text>
+<text x="1420" y="784" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle">.10.100</text>
+<text x="1210" y="800" font-size="11" font-weight="400" fill="#059669" text-anchor="middle">VLAN 5 · 192.168.5.0/24</text>
+<text x="1472" y="800" font-size="11" font-weight="400" fill="#2563eb" text-anchor="end">VLAN 10 · 192.168.10.0/24</text>
+<circle cx="1200" cy="380" r="11" fill="#dc2626"/>
+<text x="1200" y="384" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="1218" y="384" font-size="12" font-weight="600" fill="#dc2626" text-anchor="start">ACL-LAN-DMZ (Gi0/1.5, Gi0/1.10)</text>
+<circle cx="548" cy="545" r="11" fill="#dc2626"/>
+<text x="548" y="549" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="566" y="549" font-size="12" font-weight="600" fill="#dc2626" text-anchor="start">règles par zone</text>
+<rect x="700" y="560" width="350" height="230" rx="12" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="716" y="586" font-size="13" font-weight="700" fill="#1f2937" text-anchor="start">Légende</text>
+<line x1="716" y1="612" x2="760" y2="612" stroke="#4b5563" stroke-width="2.5"/>
+<text x="772" y="616" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Lien routé /30</text>
+<line x1="716" y1="636" x2="760" y2="636" stroke="#1f2937" stroke-width="4.5"/>
+<text x="772" y="640" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Trunk 802.1Q</text>
+<line x1="716" y1="660" x2="760" y2="660" stroke="#059669" stroke-width="2"/>
+<text x="772" y="664" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Port d&#x27;accès</text>
+<line x1="716" y1="684" x2="760" y2="684" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="772" y="688" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">VM hors GNS3 (nœud Cloud)</text>
+<circle cx="738" cy="708" r="10" fill="#dc2626"/>
+<text x="738" y="712" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="772" y="712" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Filtrage 1 : ACL au plus près des postes</text>
+<circle cx="738" cy="732" r="10" fill="#dc2626"/>
+<text x="738" y="736" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="772" y="736" font-size="12" font-weight="400" fill="#1f2937" text-anchor="start">Filtrage 2 : pare-feu entre les zones</text>
+<text x="716" y="776" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start" font-style="italic">Chemin VLAN → DMZ : Agence → R2 → R1 → pfSense</text>
+</svg>

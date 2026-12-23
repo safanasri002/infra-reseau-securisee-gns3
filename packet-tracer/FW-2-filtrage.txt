@@ -1,0 +1,62 @@
+enable
+configure terminal
+ip access-list extended WAN-IN
+ permit tcp any any established
+ permit icmp any any echo-reply
+ deny ip 192.168.5.0 0.0.0.255 192.168.50.0 0.0.0.255
+ deny ip 192.168.10.0 0.0.0.255 192.168.50.0 0.0.0.255
+ deny tcp 192.168.5.0 0.0.0.255 host 192.168.20.20 eq 3389
+ deny tcp 192.168.10.0 0.0.0.255 host 192.168.20.20 eq 3389
+ deny tcp 192.168.5.0 0.0.0.255 host 192.168.20.20 eq 22
+ deny tcp 192.168.10.0 0.0.0.255 host 192.168.20.20 eq 22
+ permit udp 192.168.5.0 0.0.0.255 host 192.168.20.20 eq 53
+ permit udp 192.168.10.0 0.0.0.255 host 192.168.20.20 eq 53
+ permit tcp 192.168.5.0 0.0.0.255 host 192.168.20.20 eq 53
+ permit tcp 192.168.10.0 0.0.0.255 host 192.168.20.20 eq 53
+ permit tcp 192.168.5.0 0.0.0.255 host 192.168.20.20 eq 443
+ permit tcp 192.168.10.0 0.0.0.255 host 192.168.20.20 eq 443
+ permit udp host 192.168.5.1 host 192.168.20.20 eq 67
+ permit udp host 192.168.10.1 host 192.168.20.20 eq 67
+ permit udp host 192.168.100.2 host 192.168.20.20 eq 67
+ permit icmp 192.168.5.0 0.0.0.255 host 192.168.20.20
+ permit icmp 192.168.10.0 0.0.0.255 host 192.168.20.20
+ permit icmp 192.168.5.0 0.0.0.255 host 10.0.0.1
+ permit icmp 192.168.10.0 0.0.0.255 host 10.0.0.1
+ permit tcp any host 192.168.30.10 eq 80
+ permit tcp any host 192.168.30.10 eq 443
+ permit icmp 10.0.0.0 0.0.0.7 host 10.0.0.1
+ permit icmp 10.0.0.0 0.0.0.7 192.168.30.0 0.0.0.255
+ deny ip any any
+ip access-list extended SERVERS-IN
+ permit tcp 192.168.20.0 0.0.0.255 any established
+ permit icmp 192.168.20.0 0.0.0.255 any echo-reply
+ permit udp host 192.168.20.20 eq 53 any
+ permit udp host 192.168.20.20 eq 67 host 192.168.5.1
+ permit udp host 192.168.20.20 eq 67 host 192.168.10.1
+ permit udp host 192.168.20.20 eq 67 host 192.168.100.2
+ deny ip 192.168.20.0 0.0.0.255 192.168.5.0 0.0.0.255
+ deny ip 192.168.20.0 0.0.0.255 192.168.10.0 0.0.0.255
+ deny ip 192.168.20.0 0.0.0.255 192.168.50.0 0.0.0.255
+ permit icmp 192.168.20.0 0.0.0.255 any
+ deny ip any any
+ip access-list extended DMZ-IN
+ permit tcp 192.168.30.0 0.0.0.255 any established
+ permit icmp 192.168.30.0 0.0.0.255 any echo-reply
+ deny ip 192.168.30.0 0.0.0.255 192.168.5.0 0.0.0.255
+ deny ip 192.168.30.0 0.0.0.255 192.168.10.0 0.0.0.255
+ deny ip 192.168.30.0 0.0.0.255 192.168.20.0 0.0.0.255
+ deny ip 192.168.30.0 0.0.0.255 192.168.50.0 0.0.0.255
+ deny ip 192.168.30.0 0.0.0.255 192.168.100.0 0.0.0.3
+ deny ip 192.168.30.0 0.0.0.255 10.0.0.0 0.0.0.7
+ permit icmp 192.168.30.0 0.0.0.255 any
+ permit udp 192.168.30.0 0.0.0.255 any eq 53
+ permit tcp 192.168.30.0 0.0.0.255 any eq 80
+ deny ip any any
+interface FastEthernet0/0
+ ip access-group WAN-IN in
+interface FastEthernet1/0
+ ip access-group SERVERS-IN in
+interface FastEthernet1/1
+ ip access-group DMZ-IN in
+end
+write memory

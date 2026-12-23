@@ -9,6 +9,8 @@ Projet personnel, réalisé pour une **société fictive** dont le siège est re
 - un serveur Web isolé en **DMZ** ;
 - la supervision avec **Zabbix**.
 
+![Topologie de la maquette](captures/schema-topologie.svg)
+
 > Le fichier [CONTEXT.md](CONTEXT.md) est la **source de vérité technique** (topologie, adressage, matrice des flux, décisions). Consultez-le avant chaque étape.
 
 ## Organisation du dépôt
@@ -20,6 +22,7 @@ reseau/
 ├── etapes/              ← un dossier par étape, chacun avec son README
 ├── gns3/                ← création de la topologie par l'API GNS3
 ├── configs/             ← configurations Cisco et VPCS par étape, script pfSense
+├── packet-tracer/       ← version légère pour Cisco Packet Tracer
 ├── serveurs/            ← Windows Server (DHCP), Ubuntu Server, Web DMZ
 ├── zabbix/              ← installation du serveur et des agents, création des hôtes
 ├── tests/               ← vérification du routage et tests VPCS

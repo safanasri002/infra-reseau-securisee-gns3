@@ -1,0 +1,27 @@
+enable
+configure terminal
+hostname SW1
+no ip domain-lookup
+vlan 5
+ name VLAN5
+vlan 10
+ name VLAN10
+exit
+interface GigabitEthernet0/1
+ description Trunk_vers_AGENCE
+ switchport mode trunk
+ switchport trunk allowed vlan 5,10
+ no shutdown
+interface GigabitEthernet0/2
+ description Trunk_vers_SW2
+ switchport mode trunk
+ switchport trunk allowed vlan 5,10
+ no shutdown
+interface FastEthernet0/1
+ description PC1
+ switchport mode access
+ switchport access vlan 5
+ spanning-tree portfast
+ no shutdown
+end
+write memory

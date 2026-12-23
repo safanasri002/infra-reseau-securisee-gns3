@@ -1,0 +1,27 @@
+enable
+configure terminal
+hostname FW
+no ip domain-lookup
+interface FastEthernet0/0
+ description WAN_vers_R1
+ ip address 10.0.0.1 255.255.255.252
+ no shutdown
+interface FastEthernet0/1
+ description ADMIN
+ ip address 192.168.50.1 255.255.255.0
+ no shutdown
+interface FastEthernet1/0
+ description SERVERS
+ ip address 192.168.20.1 255.255.255.0
+ no shutdown
+interface FastEthernet1/1
+ description DMZ
+ ip address 192.168.30.1 255.255.255.0
+ no shutdown
+exit
+ip route 192.168.5.0 255.255.255.0 10.0.0.2
+ip route 192.168.10.0 255.255.255.0 10.0.0.2
+ip route 192.168.100.0 255.255.255.252 10.0.0.2
+ip route 10.0.0.4 255.255.255.252 10.0.0.2
+end
+write memory
